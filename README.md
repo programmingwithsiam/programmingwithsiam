@@ -1,101 +1,93 @@
-<!--
-  GitHub Profile README
-  Owner: programmingwithsiam
--->
+<!-- Profile README | programmingwithsiam -->
 
 <div align="center">
 
-# Hi, I'm Siam Ahmed 👋
+<img src="https://avatars.githubusercontent.com/u/267285314?v=4" width="150" alt="Siam Ahmed's GitHub profile photo" />
 
-### Developer • Python • AI & Machine Learning • Full-Stack Web Development
+# SIAM AHMED
 
-Building practical software, exploring data, and learning how intelligent systems work.
+### DATA SCIENCE · MACHINE LEARNING · FULL-STACK DEVELOPMENT
 
-<a href="https://codewithsiam.vercel.app">
-  <img src="https://img.shields.io/badge/Website-CodeWithSiam-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
-</a>
-<a href="https://youtube.com/@ProgrammingBySiam">
-  <img src="https://img.shields.io/badge/YouTube-Programming%20With%20Siam-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-</a>
-<a href="https://www.instagram.com/programming.with.siam/">
-  <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="https://github.com/programmingwithsiam">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+**Developer from Bangladesh 🇧🇩**
+
+<p>
+  <a href="https://codewithsiam.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-CodeWithSiam-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://youtube.com/@ProgrammingBySiam"><img src="https://img.shields.io/badge/YOUTUBE-Programming_With_Siam-111111?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/programming.with.siam/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-0b3d20?style=flat-square&labelColor=111111" alt="Learning and building" />
+<img src="https://img.shields.io/badge/FOCUS-PYTHON%20%7C%20AI%20%7C%20WEB-0b3d20?style=flat-square&labelColor=111111" alt="Focus" />
 
 </div>
 
 ---
 
-## About Me
+## / ABOUT
 
-I'm a developer from **Bangladesh** interested in building useful digital products and understanding the technology behind them.
+I'm Siam, a developer from Bangladesh who enjoys turning ideas into useful software. I work on web applications, explore Python, and steadily build my foundations in data science and machine learning.
 
-- 💻 I build web applications and experiment with Python projects.
-- 🧠 I'm developing my foundations in **Data Science, Machine Learning, and AI**.
-- 🌱 Currently learning more about Python, data analysis, and software development.
-- 🎥 I share programming-related content through **Programming With Siam**.
-- 🎯 Long-term goal: grow into a **Data Scientist and Machine Learning Engineer**.
+- Building practical web and software projects.
+- Exploring **Python, Data Science, Machine Learning, and AI**.
+- Learning through implementation, debugging, and consistent practice.
+- Sharing my programming journey on **Programming With Siam**.
 
-I believe in learning by building: understand the fundamentals, write the code, test ideas, and improve through real projects.
+**Long-term direction:** Data Scientist / Machine Learning Engineer.
 
-## Tech & Tools
+## / TECH STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,git,github,vercel,vscode,linux&perline=7" alt="Technologies and tools" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,git,github,vercel,vscode,linux&perline=7" alt="Technology stack" />
 
 </div>
 
-## Selected Projects
+## / FEATURED WORK
 
-A few projects from my GitHub:
-
-| Project | Description | Technologies |
+| Project | What it is | Stack |
 |---|---|---|
-| [CodeWithSiam](https://github.com/programmingwithsiam/newweb) | Programming academy and learning platform | HTML, CSS, JavaScript, Firebase |
-| [Career Cabin](https://github.com/programmingwithsiam/-CAREER-CABIN) | Career and booking platform with admin workflows | Next.js, Firebase |
-| [Sales Analytics Dashboard](https://github.com/programmingwithsiam/Advanced-Data-Dashboard) | Interactive dashboard for exploring sales data | Python, Dash, Plotly, Pandas |
-| [Image Classifier](https://github.com/programmingwithsiam/Advanced-Image-Classifier) | CIFAR-10 image classification project | Python, TensorFlow, OpenCV |
-| [Sentiment Analyzer](https://github.com/programmingwithsiam/Advanced-Sentiment-analyzer) | Text sentiment analysis API project | Python, FastAPI, Transformers |
-| [House Price Predictor](https://github.com/programmingwithsiam/House-price-predictor-) | Regression and house-price prediction project | Python, Scikit-learn, FastAPI |
+| [CodeWithSiam](https://github.com/programmingwithsiam/newweb) | Programming academy and learning platform | JavaScript · Firebase |
+| [Career Cabin](https://github.com/programmingwithsiam/-CAREER-CABIN) | Career and booking platform | Next.js · Firebase |
+| [Sales Analytics Dashboard](https://github.com/programmingwithsiam/Advanced-Data-Dashboard) | Interactive sales data dashboard | Python · Dash · Pandas |
+| [Image Classifier](https://github.com/programmingwithsiam/Advanced-Image-Classifier) | CIFAR-10 image classification | Python · TensorFlow |
+| [Sentiment Analyzer](https://github.com/programmingwithsiam/Advanced-Sentiment-analyzer) | Text sentiment analysis API | Python · FastAPI |
+| [House Price Predictor](https://github.com/programmingwithsiam/House-price-predictor-) | Regression and price prediction project | Python · Scikit-learn |
 
-> Projects are part of my learning and development journey. I'm continuously improving their code, documentation, and practical applications.
+## / GITHUB ACTIVITY
 
-## Current Learning Focus
+<div align="center">
 
-- Python programming and problem solving
-- Git, GitHub, and clean development workflows
-- SQL, statistics, and data analysis
+<img src="https://ghchart.rshah.org/22c55e/programmingwithsiam" alt="GitHub contribution activity graph" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=programmingwithsiam&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=programmingwithsiam&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9" alt="Most used languages" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=programmingwithsiam&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+
+</div>
+
+## / CURRENT LEARNING
+
+- Python fundamentals and problem solving
+- Git, GitHub, and software development workflows
+- SQL, mathematics, and statistics
 - NumPy, Pandas, and exploratory data analysis
 - Machine Learning fundamentals and model evaluation
 - Full-stack application development
 
-## GitHub Overview
+## / FIND ME
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=programmingwithsiam&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Siam's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=programmingwithsiam&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+<a href="https://github.com/programmingwithsiam">GitHub</a> ·
+<a href="https://codewithsiam.vercel.app">CodeWithSiam</a> ·
+<a href="https://youtube.com/@ProgrammingBySiam">YouTube</a> ·
+<a href="https://www.instagram.com/programming.with.siam/">Instagram</a>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=programmingwithsiam&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+<br/>
 
-</div>
+**BUILD WITH PURPOSE. LEARN EVERY DAY.**
 
-## Let's Connect
-
-I'm interested in learning, collaborating on meaningful projects, and sharing ideas about software, data, and AI.
-
-- Website: [codewithsiam.vercel.app](https://codewithsiam.vercel.app)
-- YouTube: [@ProgrammingBySiam](https://youtube.com/@ProgrammingBySiam)
-- Instagram: [@programming.with.siam](https://www.instagram.com/programming.with.siam/)
-- GitHub: [@programmingwithsiam](https://github.com/programmingwithsiam)
-
----
-
-<div align="center">
-
-*Keep learning. Keep building. Keep improving.*
+<sub>Thanks for visiting my profile.</sub>
 
 </div>
