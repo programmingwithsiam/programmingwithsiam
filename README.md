@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:090b10,55:111827,100:17221b&text=SIAM%20AHMED&fontColor=ffffff&fontSize=52&fontAlignY=39&desc=PYTHON%20%7C%20FULL-STACK%20%7C%20DATA%20SCIENCE%20%26%20ML&descSize=15&descAlignY=63&animation=fadeIn" alt="Siam Ahmed — Developer profile banner"/>
+  <img width="100%" src="https://raw.githubusercontent.com/programmingwithsiam/programmingwithsiam/main/assets/github-banner.svg" alt="Siam Ahmed — Developer profile banner"/>
   <br/>
   <a href="https://codewithsiam.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://codewithsiam.vercel.app/"><img src="https://img.shields.io/badge/MY%20CV-111827?style=for-the-badge&logo=googledocs&logoColor=white" alt="CV on website"/></a>
