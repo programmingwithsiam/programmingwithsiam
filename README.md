@@ -6,7 +6,7 @@
 
 # SIAM AHMED
 
-### DATA SCIENCE · MACHINE LEARNING · FULL-STACK DEVELOPMENT
+### PYTHON · DATA SCIENCE · AI & MACHINE LEARNING · FULL-STACK DEVELOPMENT
 
 **Developer from Bangladesh 🇧🇩**
 
@@ -25,12 +25,12 @@
 
 ## / ABOUT
 
-I'm Siam, a developer from Bangladesh who enjoys turning ideas into useful software. I work on web applications, explore Python, and steadily build my foundations in data science and machine learning.
+I'm Siam, a developer from Bangladesh who enjoys turning ideas into useful software. I build web and mobile applications, work with Python, and steadily strengthen my foundations in data science and machine learning.
 
 - Building practical web and software projects.
 - Exploring **Python, Data Science, Machine Learning, and AI**.
 - Learning through implementation, debugging, and consistent practice.
-- Sharing my programming journey on **Programming With Siam**.
+- Sharing my programming journey through **Programming With Siam**.
 
 **Long-term direction:** Data Scientist / Machine Learning Engineer.
 
@@ -38,20 +38,20 @@ I'm Siam, a developer from Bangladesh who enjoys turning ideas into useful softw
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,git,github,vercel,vscode,linux&perline=7" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,firebase,flutter,dart,git,github,vercel,vscode,linux&perline=8" alt="Technology stack" />
 
 </div>
 
-## / FEATURED WORK
+## / SELECTED PROJECTS
 
-| Project | What it is | Stack |
+| Project | Overview | Technologies |
 |---|---|---|
-| [CodeWithSiam](https://github.com/programmingwithsiam/newweb) | Programming academy and learning platform | JavaScript · Firebase |
-| [Career Cabin](https://github.com/programmingwithsiam/-CAREER-CABIN) | Career and booking platform | Next.js · Firebase |
-| [Sales Analytics Dashboard](https://github.com/programmingwithsiam/Advanced-Data-Dashboard) | Interactive sales data dashboard | Python · Dash · Pandas |
-| [Image Classifier](https://github.com/programmingwithsiam/Advanced-Image-Classifier) | CIFAR-10 image classification | Python · TensorFlow |
-| [Sentiment Analyzer](https://github.com/programmingwithsiam/Advanced-Sentiment-analyzer) | Text sentiment analysis API | Python · FastAPI |
-| [House Price Predictor](https://github.com/programmingwithsiam/House-price-predictor-) | Regression and price prediction project | Python · Scikit-learn |
+| [CodeWithSiam](https://github.com/programmingwithsiam/newweb) | Free-first programming academy with course content, authentication, and learning progress. | JavaScript · Firebase · Vercel |
+| [Career Cabin](https://github.com/programmingwithsiam/-CAREER-CABIN) | Career and booking platform with role-based admin workflows and booking management. | Next.js · Firebase |
+| [LENDENN](https://github.com/programmingwithsiam/Lenden-) | Offline-first digital ledger for shopkeepers, with customer dues, payments, reports, and Bangla/English UI. | Flutter · Dart · Firebase |
+| [Sales Analytics Dashboard](https://github.com/programmingwithsiam/Advanced-Data-Dashboard) | Interactive dashboard with KPI tracking, filters, charts, and CSV export. | Python · Dash · Plotly · Pandas |
+| [Sentiment Analyzer](https://github.com/programmingwithsiam/Advanced-Sentiment-analyzer) | Transformer-based sentiment analysis API with batch inference, tests, Docker, and CI. | Python · FastAPI · Transformers |
+| [House Price Predictor](https://github.com/programmingwithsiam/House-price-predictor-) | Regression workflow with feature engineering, model tuning, explainability, and an API. | Python · Scikit-learn · FastAPI · SHAP |
 
 ## / GITHUB ACTIVITY
 
@@ -75,7 +75,7 @@ I'm Siam, a developer from Bangladesh who enjoys turning ideas into useful softw
 - Machine Learning fundamentals and model evaluation
 - Full-stack application development
 
-## / FIND ME
+## / CONNECT
 
 <div align="center">
 
