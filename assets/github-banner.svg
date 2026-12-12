@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Siam Ahmed — Developer</title>
+<desc id="desc">A dark developer banner with green code accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b10"/><stop offset=".58" stop-color="#111827"/><stop offset="1" stop-color="#10251c"/></linearGradient>
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34d399"/><stop offset="1" stop-color="#16a34a"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#94a3b8" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<path d="M850 0h350v300H720z" fill="#16a34a" opacity=".07"/>
+<path d="M1040 0h160L970 300H810z" fill="url(#green)" opacity=".10"/>
+<path d="M0 258H1200" stroke="#34d399" stroke-opacity=".45"/>
+<circle cx="1060" cy="85" r="105" fill="none" stroke="#34d399" stroke-opacity=".16" stroke-width="2"/>
+<circle cx="1060" cy="85" r="76" fill="none" stroke="#34d399" stroke-opacity=".22" stroke-width="2"/>
+<text x="82" y="72" fill="#34d399" font-family="monospace" font-size="17" letter-spacing="5">DEVELOPER • LEARNER • BUILDER</text>
+<text x="78" y="157" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700">SIAM AHMED</text>
+<text x="82" y="205" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="23">Python  /  Full-Stack Development  /  Data Science &amp; ML</text>
+<text x="82" y="244" fill="#86efac" font-family="Arial, Helvetica, sans-serif" font-size="17">Building useful things with code — one project at a time.</text>
+<text x="1025" y="118" fill="#34d399" font-family="monospace" font-size="74" font-weight="700">&lt;/&gt;</text>
+<text x="1030" y="158" fill="#cbd5e1" font-family="monospace" font-size="14" letter-spacing="2">CODE • CREATE</text>
+<text x="1030" y="180" fill="#cbd5e1" font-family="monospace" font-size="14" letter-spacing="2">• IMPROVE</text>
+</svg>
